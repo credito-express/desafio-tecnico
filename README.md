@@ -1,9 +1,4 @@
-# **Desafio Técnico – Backend (Python + FastAPI + MongoDB)**
-
-## **Objetivo**
-
-Avaliar:
-
+# **Avaliação Técnica**
 * Organização e clareza do código
 * Estruturação da arquitetura e desacoplamento
 * Boas práticas de API com FastAPI
@@ -63,24 +58,15 @@ Esse valor deve ser armazenado no documento do lead como:
 birth_date
 ```
 
-### **Regras e Expectativas da Integração:**
-
-1. A integração deve ser implementada através de uma **camada de serviço isolada**, por exemplo:
-
-   ```
-   services/external_user_service.py
-   ```
-
-2. A rota **não pode** chamar diretamente a API externa.
-
-3. Em caso de falha na requisição externa, você pode:
+### **Regras da Integração Externa:**
+1. Em caso de falha na requisição externa, você pode:
 
    * retornar erro amigável **ou**
    * definir `birth_date = null`
 
    A decisão é sua, mas deve estar documentada no README.
 
-4. O retorno do lead criado deve seguir o formato:
+2. O retorno do lead criado deve seguir o formato:
 
 ```
 {
